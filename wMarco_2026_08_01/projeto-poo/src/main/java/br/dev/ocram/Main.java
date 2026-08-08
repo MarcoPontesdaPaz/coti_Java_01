@@ -27,7 +27,7 @@ public class Main {
         estagiario.setCurso("Análise de Sistemas");
         estagiario.setBolsaAuxilio(1000.0);
 
-        System.out.println("\n\nDados do Estagiário");
+        System.out.println("\n\nDados do Estagiário_");
         System.out.println("ID: " + estagiario.getId());
         System.out.println("Nome: " + estagiario.getNome());
         System.out.println("CPF: " + estagiario.getCpf());
