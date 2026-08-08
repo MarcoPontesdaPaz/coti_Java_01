@@ -1,0 +1,44 @@
+{
+  "id" : "f1c8a0d7-043f-4ca8-92ca-0ac060e8b9b8",
+  "cliente" : {
+    "id" : "f557edca-76a0-4ea0-afa2-7d4a196b0546",
+    "nome" : "Marco Pontes",
+    "email" : "marcopontes@uol.com.br"
+  },
+  "dataHora" : "2026-08-08T13:08:18.8171577",
+  "valor" : 23000.0,
+  "status" : "PENDENTE",
+  "itensPedido" : [ {
+    "id" : "06182fbe-9b52-4d4b-a677-27eeb33d1f03",
+    "produto" : {
+      "id" : "8a9b8624-c14c-4655-b332-333e7ed7a689",
+      "nome" : "Notebook DELL",
+      "preco" : 19500.0
+    },
+    "quantidade" : 1
+  }, {
+    "id" : "57f12da2-193a-415b-9f03-f7032302a62d",
+    "produto" : {
+      "id" : "ac03aa7d-984e-43b8-beed-21ce7f82c8f4",
+      "nome" : "monitor Samsung",
+      "preco" : 1500.0
+    },
+    "quantidade" : 1
+  }, {
+    "id" : "c63d5ca7-6e44-4f7f-b3df-cf13e43e9c8c",
+    "produto" : {
+      "id" : "e0c44bc2-de33-482a-a7af-1c1934f97705",
+      "nome" : "Teclado e mouse DELL",
+      "preco" : 500.0
+    },
+    "quantidade" : 1
+  }, {
+    "id" : "1f1bf6a7-b8f7-4405-847d-76b34e21aaf1",
+    "produto" : {
+      "id" : "c87a8d66-96fa-4067-82b2-9a506f6e3723",
+      "nome" : "Cadeira Gamer DELL",
+      "preco" : 1500.0
+    },
+    "quantidade" : 1
+  } ]
+}
