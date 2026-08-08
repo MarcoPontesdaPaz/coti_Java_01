@@ -1,0 +1,30 @@
+2026_07_18 
+
+	memberclass.com.br
+		Java POO
+		SpringBoot
+		Angular
+		Docker
+		
+	Configuracao do ambiente
+		
+		JDK 		-	https://download.oracle.com/java/25/latest/jdk-25_windows-x64_bin.msi
+		
+						JAVA_HOME=C:\Program Files\Java\jdk-25.0.2\bin
+		
+		Docs		-	https://www.oracle.com/br/java/technologies/javase-jdk25-doc-downloads.html
+						https://docs.oracle.com/en/java/javase/25/index.html
+					
+		Intellij	-	https://www.jetbrains.com/idea/download/?section=windows
+		
+	
+	File -> Project Structure	(Configurar o Java)
+
+
+
+2026_07_25
+
+	Docker
+		https://www.docker.com/products/docker-desktop/
+			Download for Windows – AMD64
+			Certifique-se de manter marcada a opção recomendada de usar o WSL 2 (Windows Subsystem for Linux),

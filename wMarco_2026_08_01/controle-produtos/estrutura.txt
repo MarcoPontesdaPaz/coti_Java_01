@@ -1,0 +1,36 @@
+Entity
+  ↓
+Repository
+  ↓
+Service
+  ↓
+Controller
+  ↓
+View
+  ↓
+Main
+
+//  Main → View → Controller → Service → Repository → Banco
+/*
+    Produto
+      ↕
+    View → Controller → Service → Repository
+
+    Main
+    Inicia e monta a aplicação.
+
+    View
+    Lê dados e mostra resultados.
+
+    Controller
+    Recebe a solicitação da View e direciona a operação.
+
+    Service
+    Aplica validações e regras de negócio.
+
+    Repository
+    Executa SQL e conversa com o banco.
+
+    Entity
+    Representa os dados do domínio.
+ */
